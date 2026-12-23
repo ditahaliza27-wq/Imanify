@@ -1,0 +1,21 @@
+type K = { id: string; kat: string; judul: string; isi: string[]; sumber: string; tanya: string; opsi: string[]; benar: number };
+export const KISAH: K[] = [
+  { id: "yunus", kat: "Nabi & Rasul", judul: "Nabi Yunus di dalam gelap", sumber: "QS Al-Anbiya: 87–88, QS As-Saffat: 139–148",
+    isi: ["Nabi Yunus pergi meninggalkan kaumnya dalam keadaan marah. Beliau lalu naik kapal yang penuh muatan. Setelah diundi, beliau yang kalah, kemudian ditelan ikan besar.", "Di dalam gelap, beliau tidak menyalahkan siapa pun. Beliau berseru: tidak ada Tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang yang zalim.", "Allah mengabulkan dan menyelamatkannya dari kesusahan. Allah juga menegaskan, begitulah Dia menyelamatkan orang-orang beriman. Jadi kalau lagi sempit, mulai dari mengakui salah dan kembali kepada-Nya."],
+    tanya: "Apa yang Nabi Yunus lakukan di dalam gelap?", opsi: ["Berdoa dan mengakui kesalahan", "Menyalahkan kaumnya", "Menyerah dan diam"], benar: 0 },
+  { id: "musa", kat: "Nabi & Rasul", judul: "Nabi Musa di tepi laut", sumber: "QS Asy-Syu'ara: 61–66",
+    isi: ["Bani Israil dikejar Fir'aun dan pasukannya. Di depan ada laut, di belakang ada musuh. Pengikut Musa panik dan bilang mereka pasti tersusul.", "Nabi Musa menjawab dengan yakin: sekali-kali tidak, Tuhanku bersamaku, Dia akan memberiku petunjuk.", "Lalu Allah menyuruhnya memukul laut dengan tongkat. Laut terbelah, Musa dan pengikutnya selamat. Jalan keluar bisa datang dari arah yang nggak pernah kita bayangkan."],
+    tanya: "Apa jawaban Musa saat pengikutnya panik?", opsi: ["Kita menyerah saja", "Tuhanku bersamaku", "Kita lawan sendiri"], benar: 1 },
+  { id: "abubakar", kat: "Sahabat", judul: "Abu Bakar di dalam gua", sumber: "QS At-Taubah: 40, HR Bukhari no. 3653",
+    isi: ["Saat hijrah, Rasulullah ﷺ dan Abu Bakar bersembunyi di gua. Orang-orang yang mencari mereka sudah sangat dekat.", "Abu Bakar khawatir. Kalau salah satu dari mereka melihat ke bawah, pasti ketahuan.", "Rasulullah ﷺ menenangkan: bagaimana dugaanmu tentang dua orang, sedangkan yang ketiganya Allah? Jangan sedih, Allah bersama kita. Keduanya pun selamat."],
+    tanya: "Di mana mereka bersembunyi?", opsi: ["Di rumah", "Di kebun", "Di gua"], benar: 2 },
+  { id: "bilal", kat: "Sahabat", judul: "Suara langkah Bilal", sumber: "HR Bukhari no. 1149, HR Muslim no. 2458",
+    isi: ["Suatu Subuh, Rasulullah ﷺ bertanya kepada Bilal tentang amalan yang paling ia harapkan. Sebab beliau mendengar suara sandal Bilal di surga.", "Jawaban Bilal sederhana. Setiap selesai bersuci, siang atau malam, ia selalu salat semampunya.", "Amalnya kelihatan kecil, tapi dijaga terus. Kita juga bisa mulai dari satu kebiasaan yang rutin."],
+    tanya: "Amalan apa yang dijaga Bilal?", opsi: ["Salat setelah bersuci", "Puasa setiap hari", "Berdagang"], benar: 0 },
+  { id: "khadijah", kat: "Keluarga", judul: "Khadijah yang menenangkan", sumber: "HR Bukhari no. 3",
+    isi: ["Setelah menerima wahyu pertama, Rasulullah ﷺ pulang dalam keadaan gemetar dan minta diselimuti.", "Khadijah tidak ikut panik. Ia meyakinkan bahwa Allah tidak akan menghinakan beliau, karena beliau menyambung silaturahmi, membantu yang lemah, memuliakan tamu, dan menolong orang yang kesusahan.", "Lalu ia menemani beliau menemui Waraqah bin Naufal. Kadang dukungan terbaik adalah hadir dan mengingatkan kebaikan seseorang."],
+    tanya: "Apa yang dilakukan Khadijah?", opsi: ["Meragukan beliau", "Menenangkan dan menemani", "Pergi"], benar: 1 },
+  { id: "fatimah", kat: "Keluarga", judul: "Hadiah untuk Fatimah", sumber: "HR Bukhari no. 5361, HR Muslim no. 2727",
+    isi: ["Fatimah lelah menggiling gandum sampai tangannya terasa sakit. Ia datang kepada ayahnya untuk meminta seorang pembantu.", "Rasulullah ﷺ mengajarkan sesuatu yang lebih baik: sebelum tidur, baca tasbih 33 kali, tahmid 33 kali, dan takbir 34 kali.", "Buat kamu yang capek seharian, amalan ini bisa jadi teman sebelum memejamkan mata."],
+    tanya: "Berapa kali takbirnya?", opsi: ["33", "100", "34"], benar: 2 },
+];

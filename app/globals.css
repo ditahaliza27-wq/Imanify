@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@theme inline {
+  --color-krem: #FFF3E2;
+  --color-oranye: #FBAB57;
+  --color-aprikot: #FEC674;
+  --color-arang: #222222;
+  --font-teks: var(--font-lora), Georgia, serif;
+  --font-arab: var(--font-amiri), serif;
+}
+body { background: #FFF3E2; color: #222; font-family: var(--font-teks); }
+a:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
+/* Banner maskot. Angka detik (s) mengatur kecepatan: besar = pelan, kecil = cepat */
+.banner{display:flex;align-items:center;gap:.75rem;background:#222222;color:#FFF3E2;border:1px solid #FFF3E233;border-radius:1.5rem;padding:1rem}
+.banner .teks{flex:1;min-width:0}
+.banner h1{margin:0;font-size:1.6rem;font-weight:600}
+.banner p{margin:.25rem 0 .5rem;font-size:.8rem;line-height:1.4}
+.banner .mode{display:flex;gap:.25rem}
+.banner .mode button{font:inherit;font-size:.72rem;cursor:pointer;color:#FFF3E2;background:none;border:1px solid #FFF3E266;border-radius:2rem;padding:.2rem .5rem}
+.banner .mode button[aria-pressed="true"]{background:#FBAB57;border-color:#FBAB57;color:#222222}
+.mk{position:relative;flex:0 0 120px;width:120px;height:120px;background:none;border:0;padding:0;cursor:pointer}
+.mk .lompat,.mk .gerak,.mk img,.mk .bulat{display:block;width:100%;height:100%}
+.mk img{object-fit:contain;filter:drop-shadow(0 0 1px #FFF3E2)}
+.mk .bulat{border-radius:50%;background:#FBAB57}
+.pagi .gerak{animation:pagi 4s ease-in-out infinite}
+.siang .gerak{animation:siang 1.8s ease-in-out infinite;transform-origin:50% 100%}
+.malam .gerak{animation:napas 6s ease-in-out infinite}
+.mk .lompat.aktif{animation:loncat .7s ease-out}
+.balon{position:absolute;right:0;bottom:calc(100% - 6px);z-index:5;width:max-content;max-width:150px;background:#FFF3E2;color:#222222;border-radius:1rem;padding:.35rem .7rem;font-size:.75rem;box-shadow:0 2px 8px #0004}
+.balon::after{content:"";position:absolute;top:100%;right:52px;border:7px solid transparent;border-top-color:#FFF3E2;border-bottom:0}
+.bintang{position:absolute;color:#FEC674;font-style:normal;font-size:.8rem;animation:kelip 3s ease-in-out infinite}
+.b1{left:-4px;top:20px}.b2{right:0;top:6px;animation-delay:1s}.b3{right:-6px;bottom:30px;animation-delay:2s}
+@keyframes pagi{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-7px) rotate(4deg)}}
+@keyframes siang{0%,100%{transform:translateY(0) rotate(-6deg)}25%{transform:translateY(-9px) rotate(0)}50%{transform:translateY(0) rotate(6deg)}75%{transform:translateY(-9px) rotate(0)}}
+@keyframes napas{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.03)}}
+@keyframes loncat{40%{transform:translateY(-22px)}}
+@keyframes kelip{0%,100%{opacity:.2}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.mk .gerak,.mk .lompat.aktif,.bintang{animation:none!important}}
