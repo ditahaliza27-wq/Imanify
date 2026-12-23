@@ -1,13 +1,14 @@
 "use client";
 import { useEffect, useState } from "react";
+import { setelan } from "@/lib/setelan";
 
 const API = "https://equran.id/api/v2/surat";
-const QARI = "05"; // Misyari Rasyid Al-Afasy
 type Surat = { nomor: number; namaLatin: string; nama: string; arti: string; jumlahAyat: number; audioFull: Record<string, string> };
 type Ayat = { nomorAyat: number; teksArab: string; teksLatin: string; teksIndonesia: string; audio: Record<string, string> };
 const baca = (k: string) => JSON.parse(localStorage.getItem(k) ?? "null");
 
 export default function AlQuran() {
+  const QARI = setelan().qari;
   const [daftar, setDaftar] = useState<Surat[]>([]);
   const [surat, setSurat] = useState<(Surat & { ayat: Ayat[] }) | null>(null);
   const [cari, setCari] = useState("");

@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import { ketuk } from "@/lib/setelan";
 import { TENANG } from "@/lib/tenang.js";
 
 export default function Tenang() {
@@ -23,7 +24,7 @@ export default function Tenang() {
           <p className="italic">{d.latin}</p>
           <p className="mt-2">{d.arti}</p>
           <p className="mt-1 text-sm">{d.sumber}</p>
-          <button onClick={() => { setN(Math.min(n + 1, d.target)); navigator.vibrate?.(n + 1 >= d.target ? 300 : 30); }}
+          <button onClick={() => { setN(Math.min(n + 1, d.target)); ketuk(n + 1 >= d.target); }}
             className="mt-5 h-44 w-44 rounded-full bg-aprikot text-4xl font-semibold">{n}<span className="block text-base">dari {d.target}</span></button>
           {n >= d.target && <p className="mt-2">Selesai. Semoga hatimu lebih lapang.</p>}
           <button className="mt-3 block w-full underline" onClick={() => setN(0)}>Ulangi hitungan</button>

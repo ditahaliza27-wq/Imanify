@@ -1,5 +1,6 @@
 "use client";
 import { useEffect } from "react";
+import { setelan } from "@/lib/setelan";
 import { jadwal } from "@/lib/hitung.js";
 import { beriTahu, lokasi } from "@/lib/alarm";
 
@@ -14,9 +15,16 @@ export default function Pengingat() {
         localStorage.setItem("malam", hari);
         beriTahu("Sebelum tidur, yuk Tutup Hari");
       }
+      const s = setelan(), jam = kini.toTimeString().slice(0, 5);
+      for (const [waktu, jamnya] of [["pagi", s.pagi], ["petang", s.petang]]) {
+        if (s.dzikir && jam === jamnya && localStorage.getItem("dzikir-" + waktu) !== hari) {
+          localStorage.setItem("dzikir-" + waktu, hari);
+          beriTahu(`Waktunya dzikir ${waktu}`);
+        }
+      }
       const l = lokasi();
       for (const [nama, w] of jadwal(l.lat, l.lng, new Date())) {
-        if (nama === "Terbit") continue;
+        if (nama === "Terbit" || !setelan().adzan[nama]) continue;
         const lewat = Date.now() - w.getTime();
         const kunci = w.toISOString();
         if (lewat >= 0 && lewat < 60000 && localStorage.getItem("terakhir") !== kunci) {

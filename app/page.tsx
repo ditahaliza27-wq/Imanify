@@ -58,7 +58,7 @@ export default function Beranda() {
           <p className="text-xs">{kini.toLocaleDateString("id-ID", { weekday: "long", day: "numeric", month: "short", year: "numeric" })} • {kini.toLocaleDateString("id-ID-u-ca-islamic-umalqura", { day: "numeric", month: "long", year: "numeric" })}</p>
         </div>
         <div className="flex gap-2">
-          <Link href="/waktu" aria-label="Notifikasi"><img src="/menu/notifikasi.png" alt="" className="h-7 w-7" /></Link>
+          <Link href="/notifikasi" aria-label="Notifikasi"><img src="/menu/notifikasi.png" alt="" className="h-7 w-7" /></Link>
           <Link href="/profil" aria-label="Profil"><img src="/menu/profil.png" alt="" className="h-7 w-7" /></Link>
         </div>
       </div>

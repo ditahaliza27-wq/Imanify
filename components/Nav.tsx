@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-const NAV = [["/", "beranda", "Beranda"], ["/kiblat", "kiblat", "Kiblat"], ["/al-quran", "quran-nav", "Al-Qur’an"], ["/waktu", "notifikasi", "Notifikasi"], ["/profil", "profil", "Profil"]];
+const NAV = [["/", "beranda", "Beranda"], ["/kiblat", "kiblat", "Kiblat"], ["/al-quran", "quran-nav", "Al-Qur’an"], ["/notifikasi", "notifikasi", "Notifikasi"], ["/profil", "profil", "Profil"]];
 export default function Nav() {
   const p = usePathname();
   return (
