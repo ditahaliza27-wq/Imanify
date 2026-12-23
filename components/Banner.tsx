@@ -8,7 +8,7 @@ export const MODE = [
 ];
 const UCAPAN = ["Assalamualaikum!", "Semangat ya hari ini", "Yuk dzikir sebentar", "Allah sayang kamu"];
 
-export default function Banner({ mode, pilih }: { mode: number; pilih: (i: number) => void }) {
+export default function Banner({ mode }: { mode: number; pilih?: (i: number) => void }) {
   const [klik, setKlik] = useState(0);
   const [balon, setBalon] = useState("");
   const [gagal, setGagal] = useState("");
@@ -26,7 +26,6 @@ export default function Banner({ mode, pilih }: { mode: number; pilih: (i: numbe
       <div className="teks">
         <h1>Imanify</h1>
         <p>{m.sapaan}</p>
-        <div className="mode">{MODE.map((x, i) => <button key={x.nama} aria-pressed={i === mode} onClick={() => pilih(i)}>{x.nama}</button>)}</div>
       </div>
       <button className={`mk ${m.file}`} onClick={sentuh} aria-label="Sapa maskot">
         {balon && <span className="balon" role="status">{balon}</span>}

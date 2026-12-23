@@ -16,6 +16,7 @@ export default function Pengingat() {
       }
       const l = lokasi();
       for (const [nama, w] of jadwal(l.lat, l.lng, new Date())) {
+        if (nama === "Terbit") continue;
         const lewat = Date.now() - w.getTime();
         const kunci = w.toISOString();
         if (lewat >= 0 && lewat < 60000 && localStorage.getItem("terakhir") !== kunci) {

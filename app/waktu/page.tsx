@@ -33,7 +33,7 @@ export default function Waktu() {
 
   const hari = jadwal(l.lat, l.lng, kini);
   const besok = jadwal(l.lat, l.lng, new Date(kini.getTime() + 86400000));
-  const [nama, w] = [...hari, ...besok].find(([, x]) => x > kini)!;
+  const [nama, w] = [...hari, ...besok].find(([n, x]) => n !== "Terbit" && x > kini)!;
   const s = Math.floor((w.getTime() - kini.getTime()) / 1000);
   const mundur = [s / 3600, (s / 60) % 60, s % 60].map((n) => String(Math.floor(n)).padStart(2, "0")).join(":");
   const tombol = "rounded-full border border-arang px-4 py-2";
