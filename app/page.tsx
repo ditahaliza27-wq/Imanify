@@ -6,7 +6,7 @@ import { jadwal } from "@/lib/hitung.js";
 import { lokasi } from "@/lib/alarm";
 
 const KELOMPOK = [
-  ["IBADAH", [["al-quran", "Al-Qur’an"], ["dzikir", "Dzikir"], ["dzikir-pagi-petang", "Dzikir Pagi Petang"], ["tasbih", "Tasbih Digital"], ["panduan-sholat", "Panduan Sholat"]]],
+  ["IBADAH", [["al-quran", "Al-Qur’an"], ["sirah", "Sirah Nabawiyah"], ["dzikir-pagi-petang", "Dzikir Pagi Petang"], ["tasbih", "Tasbih Digital"], ["panduan-sholat", "Panduan Sholat"]]],
   ["BELAJAR", [["hadits", "Hadits"], ["kisah", "Kisah"], ["doa", "Doa"]]],
   ["HATI", [["tenang", "Tenang"], ["catatan-hati", "Catatan Hati"], ["ingat", "Ingat"], ["tutup-hari", "Tutup Hari"], ["sedekah", "Sedekah"]]],
 ] as const;
@@ -82,7 +82,7 @@ export default function Beranda() {
           <div className="grid grid-cols-3 gap-3">
             {isi.map(([slug, label]) => (
               <Link key={slug} href={`/${slug}`} className="flex flex-col items-center rounded-2xl border border-aprikot bg-white p-2 text-center text-xs font-semibold text-arang shadow-sm">
-                <img src={`/menu/${slug}.png`} alt="" className="mb-1 h-12 w-14 object-contain" />{label}
+                <img src={`/menu/${slug}.png`} alt="" className="mb-1 h-12 w-14 object-contain" />{label}{slug === "sirah" && <span className="font-normal">🔒 Segera</span>}
               </Link>
             ))}
           </div>
